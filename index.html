@@ -3,399 +3,221 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#070b10">
-  <meta name="description" content="Ryan Rhodes is a Dallas-based creative technologist building useful systems across AI, automation, data, and IT.">
-  <meta property="og:title" content="Ryan Rhodes — Creative Technologist">
-  <meta property="og:description" content="Intelligent systems, thoughtful automation, and practical technology.">
+  <meta name="theme-color" content="#111820">
+  <meta name="description" content="Ryan Rhodes is a Dallas–Fort Worth IT professional with three years of experience, CCNA and CompTIA A+ certifications, and interests in technology consulting, business analysis, automation and infrastructure.">
+  <meta property="og:title" content="Ryan Rhodes | Technology &amp; IT Portfolio">
+  <meta property="og:description" content="Practical technology solutions, IT experience, certifications and selected projects.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://pyro048.github.io/">
-  <meta property="og:image" content="https://pyro048.github.io/assets/social-preview.svg">
   <link rel="canonical" href="https://pyro048.github.io/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-  <title>Ryan Rhodes — Creative Technologist</title>
+  <title>Ryan Rhodes | Technology &amp; IT Portfolio</title>
+  <style>
+    :root{color-scheme:dark;--bg:#111820;--panel:#18222c;--panel2:#1d2934;--line:#30404d;--text:#f3f6f8;--muted:#b2c0cb;--accent:#8dd7cb;--width:1120px}
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:100px}
+    body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}
+    a:focus-visible{outline:3px solid var(--accent);outline-offset:5px;border-radius:3px}
+    h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.18;letter-spacing:-.035em}
+    h1{font-size:clamp(3rem,7vw,5rem);font-weight:720}
+    h2{font-size:clamp(1.75rem,3.5vw,2.5rem);font-weight:680}
+    h3{font-size:1.25rem;font-weight:650}
+    p{color:var(--muted)}ul{padding-left:1.15rem;margin:1rem 0 0;color:var(--muted)}li+li{margin-top:.4rem}
+    .wrap{width:min(var(--width),calc(100% - 64px));margin-inline:auto}
+    .skip{position:absolute;left:1rem;top:-100px;padding:.8rem 1rem;background:var(--accent);color:var(--bg);z-index:100}.skip:focus{top:1rem}
+    header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+    .header-inner{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;min-height:76px}
+    .brand{display:flex;align-items:center;gap:.75rem;font-weight:680;white-space:nowrap}
+    .mark{display:grid;place-items:center;width:38px;height:38px;border:1px solid var(--line);background:var(--panel);color:var(--accent);border-radius:10px;font-size:.9rem;letter-spacing:-.03em}
+    nav{display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;font-size:.9rem;color:var(--muted)}
+    nav .nav-contact{color:var(--accent);font-weight:650}
+    section{padding:72px 0;border-bottom:1px solid var(--line)}
+    .hero{padding:92px 0 74px}
+    .hero-grid{display:grid;grid-template-columns:1.45fr 1fr;gap:56px;align-items:center}
+    .eyebrow,.kicker{color:var(--accent);font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.13em}
+    .hero h1{margin:1rem 0 .6rem}
+    .hero-role{font-size:clamp(1.3rem,3vw,1.8rem);line-height:1.35;font-weight:520;letter-spacing:-.025em;color:var(--text)}
+    .hero-intro{max-width:610px;margin-top:1.2rem;font-size:1.06rem}
+    .actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.8rem}
+    .button{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;border:1px solid var(--line);border-radius:8px;padding:.7rem 1.1rem;font-size:.91rem;font-weight:650;min-height:45px;transition:background .15s,border-color .15s,color .15s}
+    .button.primary{background:var(--accent);border-color:var(--accent);color:#10221f}
+    .button.primary:hover{background:#b0e7de;color:#10221f}
+    .button.secondary:hover{background:var(--panel2);border-color:var(--accent)}
+    .profile{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:1.6rem}
+    .profile-head{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-bottom:1.1rem;border-bottom:1px solid var(--line)}
+    .profile-head strong{font-size:.95rem}
+    .location{font-size:.78rem;color:var(--muted)}
+    .facts{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem 1rem;margin:1.4rem 0}
+    .facts div{min-width:0}.facts dt{font-size:1.65rem;font-weight:690;line-height:1.2;letter-spacing:-.04em}.facts dd{margin:.3rem 0 0;color:var(--muted);font-size:.8rem}
+    .availability{display:flex;align-items:flex-start;gap:.55rem;padding-top:1rem;border-top:1px solid var(--line);font-size:.84rem;color:var(--muted)}
+    .dot{flex:none;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-top:.5rem}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:2rem;margin-bottom:1.8rem}
+    .section-head h2{margin-top:.55rem}.section-head p{max-width:470px}
+    .about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:start}
+    .about-grid h2{margin:.6rem 0 0}
+    .about-copy p+p{margin-top:1rem}
+    .card{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:1.5rem;min-width:0}
+    .experience-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:1.1rem;align-items:start}
+    .experience-side{display:grid;gap:1.1rem}
+    .label{font-size:.74rem;text-transform:uppercase;letter-spacing:.095em;color:var(--accent);font-weight:680}
+    .role-head{display:flex;justify-content:space-between;gap:1rem;align-items:start;flex-wrap:wrap;margin:.55rem 0 .75rem}
+    .role-head p,.meta{font-size:.85rem;color:var(--muted)}
+    .card>p{margin-top:.65rem}
+    .cert-list{display:grid;gap:.8rem;margin-top:1rem}
+    .cert{display:flex;align-items:center;gap:.8rem;padding:.85rem;background:var(--bg);border:1px solid var(--line);border-radius:8px}
+    .cert-badge{flex:none;border:1px solid var(--line);color:var(--accent);border-radius:6px;width:39px;height:39px;display:grid;place-items:center;font-size:.72rem;font-weight:750}
+    .cert strong,.cert small{display:block}.cert small{font-size:.79rem;color:var(--muted)}
+    .feature{display:grid;grid-template-columns:1.05fr 1fr;gap:2rem;padding:2rem;align-items:center;margin-bottom:1.1rem}
+    .feature h3{font-size:1.7rem;margin:.6rem 0 .8rem}
+    .feature p+p{margin-top:.8rem}
+    .tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:1.2rem}
+    .tags span{border:1px solid var(--line);background:var(--bg);border-radius:5px;padding:.25rem .55rem;color:var(--muted);font-size:.75rem;line-height:1.4}
+    .architecture{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:1.1rem;text-align:center}
+    .architecture .label{display:block;text-align:left;margin-bottom:1rem}
+    .node{padding:.65rem .4rem;border:1px solid var(--line);border-radius:7px;background:var(--panel);min-width:0}
+    .node strong,.node small{display:block}.node strong{font-size:.86rem;overflow-wrap:anywhere}.node small{font-size:.69rem;color:var(--muted)}
+    .node.manager{border-color:#54877f;background:#1c332f}
+    .connector{height:15px;width:1px;background:#69817f;margin:auto}
+    .workers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.45rem}
+    .project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem}
+    .project-card{display:flex;flex-direction:column;align-items:flex-start}
+    .project-card h3{margin:.55rem 0 .35rem}.project-card .tags{margin-top:auto;padding-top:1.1rem}
+    .project-card p{font-size:.94rem}
+    .skill-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem}
+    .skill-card h3{font-size:1.06rem}.skill-card p{font-size:.9rem}
+    .contact{padding:64px 0}.contact-layout{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+    .contact h2{margin:.55rem 0 .85rem}.contact .actions{margin-top:0}.contact-links{display:grid;gap:.3rem;margin-top:1rem;font-size:.9rem;color:var(--muted);overflow-wrap:anywhere}
+    footer{padding:1.5rem 0;font-size:.82rem;color:var(--muted)}.footer-inner{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+    @media(max-width:900px){.hero-grid,.about-grid,.feature{grid-template-columns:1fr;gap:2rem}.hero{padding:64px 0}.profile{max-width:620px}.skill-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.section-head{align-items:start;flex-direction:column;gap:.65rem}.experience-grid{grid-template-columns:1fr}.experience-side{grid-template-columns:1fr 1fr}.contact-layout{grid-template-columns:1fr}.hero h1{font-size:clamp(3rem,8vw,4.5rem)}}
+    @media(max-width:600px){.wrap{width:calc(100% - 36px)}.header-inner{align-items:flex-start;flex-direction:column;gap:.7rem;padding:12px 0}nav{gap:.55rem 1.1rem;font-size:.8rem}html{scroll-padding-top:135px}section{padding:48px 0}.hero{padding:48px 0}.hero-grid{gap:1.6rem}.project-grid,.skill-grid,.experience-side{grid-template-columns:1fr}.feature,.card{padding:1.15rem}.profile{padding:1.2rem}.architecture{padding:.75rem}.contact{padding:48px 0}.button{padding:.65rem .85rem}.facts dt{font-size:1.45rem}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <div class="ambient" aria-hidden="true">
-    <span class="orb orb-one"></span>
-    <span class="orb orb-two"></span>
-    <span class="grid-field"></span>
-  </div>
-
-  <header class="site-header" data-header>
-    <a class="brand" href="#top" aria-label="Ryan Rhodes, home">
-      <span class="brand-mark" aria-hidden="true">RR</span>
-      <span class="brand-copy"><strong>Ryan Rhodes</strong><small>Dallas, Texas</small></span>
-    </a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" data-nav-toggle>
-      <span></span><span></span><span></span><span class="sr-only">Toggle navigation</span>
-    </button>
-    <nav id="primary-navigation" class="site-nav" aria-label="Primary navigation" data-nav>
-      <a href="#about">About</a>
-      <a href="#work">Projects</a>
-      <a href="#experience">Experience</a>
-      <a href="#toolkit">Toolkit</a>
-      <a class="nav-cta" href="#contact">Let’s connect <span aria-hidden="true">↗</span></a>
-    </nav>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Ryan Rhodes home"><span class="mark" aria-hidden="true">RR</span>Ryan Rhodes</a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#toolkit">Skills</a><a class="nav-contact" href="#contact">Contact</a>
+      </nav>
+    </div>
   </header>
-
   <main id="main">
-    <section id="top" class="hero section-shell">
-      <div class="hero-copy reveal">
-        <div class="eyebrow"><span class="status-dot"></span> Creative technology · AI systems · automation</div>
-        <h1>I build intelligent systems that turn <span class="gradient-text">ideas into useful technology.</span></h1>
-        <p class="hero-intro">I’m Ryan Rhodes, a recent Texas Tech IT graduate combining technical problem solving, creative exploration, and practical execution across AI, data, automation, and infrastructure.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#work">View projects <span aria-hidden="true">↓</span></a>
-          <a class="button button-ghost" href="#about">About me</a>
-          <a class="text-link" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+    <section id="top" class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Dallas–Fort Worth, Texas</p>
+          <h1>Ryan Rhodes.</h1>
+          <p class="hero-role">Technology &amp; IT professional</p>
+          <p class="hero-intro">I connect technology and business needs through practical problem solving, systems support, data analysis and automation. I bring over three years of hands-on IT experience, a business-focused technology degree and two industry certifications.</p>
+          <div class="actions"><a class="button primary" href="#work">Explore my projects <span aria-hidden="true">↓</span></a><a class="button secondary" href="#contact">Get in touch <span aria-hidden="true">↗</span></a></div>
         </div>
-        <dl class="hero-facts" aria-label="Highlights">
-          <div><dt>3 years</dt><dd>hands-on IT experience</dd></div>
-          <div><dt>3.8 GPA</dt><dd>Texas Tech University</dd></div>
-          <div><dt>AI + systems</dt><dd>built around real problems</dd></div>
-        </dl>
-      </div>
-
-      <div class="hero-visual reveal" data-delay="1" aria-label="Original illustration of human direction connected to an intelligent system">
-        <svg class="hero-network" viewBox="0 0 640 640" role="img" aria-labelledby="hero-visual-title hero-visual-desc">
-          <title id="hero-visual-title">Human-guided intelligent system</title>
-          <desc id="hero-visual-desc">A central core links human intent with agents, data, tools, memory, and verification.</desc>
-          <defs>
-            <linearGradient id="ringGradient" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" stop-color="#71f6d1"/>
-              <stop offset="0.5" stop-color="#7ba8ff"/>
-              <stop offset="1" stop-color="#b978ff"/>
-            </linearGradient>
-            <radialGradient id="coreGradient">
-              <stop offset="0" stop-color="#eafff9" stop-opacity=".98"/>
-              <stop offset=".18" stop-color="#71f6d1" stop-opacity=".85"/>
-              <stop offset=".62" stop-color="#4469ef" stop-opacity=".28"/>
-              <stop offset="1" stop-color="#070b10" stop-opacity="0"/>
-            </radialGradient>
-            <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
-              <feGaussianBlur stdDeviation="10" result="blur"/>
-              <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-            </filter>
-          </defs>
-          <g class="network-lines" fill="none" stroke="url(#ringGradient)" stroke-linecap="round">
-            <circle cx="320" cy="320" r="232" opacity=".15"/>
-            <circle cx="320" cy="320" r="168" opacity=".22" stroke-dasharray="6 12"/>
-            <path d="M320 320L320 94M320 320L514 196M320 320L526 409M320 320L320 548M320 320L111 422M320 320L118 188" opacity=".38"/>
-            <path class="signal signal-a" d="M320 320L514 196"/>
-            <path class="signal signal-b" d="M320 320L111 422"/>
-            <path class="signal signal-c" d="M320 320L320 94"/>
-          </g>
-          <g class="orbit orbit-one">
-            <circle cx="320" cy="94" r="9" fill="#71f6d1"/>
-            <circle cx="514" cy="196" r="9" fill="#7ba8ff"/>
-            <circle cx="526" cy="409" r="9" fill="#b978ff"/>
-            <circle cx="320" cy="548" r="9" fill="#71f6d1"/>
-            <circle cx="111" cy="422" r="9" fill="#7ba8ff"/>
-            <circle cx="118" cy="188" r="9" fill="#b978ff"/>
-          </g>
-          <g class="core" filter="url(#softGlow)">
-            <circle cx="320" cy="320" r="94" fill="url(#coreGradient)"/>
-            <circle cx="320" cy="320" r="58" fill="#0b1519" stroke="url(#ringGradient)" stroke-width="1.5"/>
-            <path d="M289 329c16-28 38-43 62-46M289 310c17 30 39 45 63 47M320 275v90" fill="none" stroke="url(#ringGradient)" stroke-width="3" stroke-linecap="round"/>
-            <circle cx="289" cy="319" r="5" fill="#71f6d1"/>
-            <circle cx="352" cy="283" r="5" fill="#7ba8ff"/>
-            <circle cx="352" cy="357" r="5" fill="#b978ff"/>
-          </g>
-          <g class="visual-labels" fill="#dce7eb" font-family="Inter, Arial, sans-serif" font-size="12" letter-spacing="1.4">
-            <text x="320" y="65" text-anchor="middle">HUMAN INTENT</text>
-            <text x="532" y="178">AGENTS</text>
-            <text x="548" y="417">TOOLS</text>
-            <text x="320" y="584" text-anchor="middle">VERIFICATION</text>
-            <text x="41" y="443">MEMORY</text>
-            <text x="52" y="171">DATA</text>
-          </g>
-        </svg>
-        <div class="visual-chip chip-one"><span></span> Observe</div>
-        <div class="visual-chip chip-two"><span></span> Orchestrate</div>
-        <div class="visual-chip chip-three"><span></span> Verify</div>
+        <aside class="profile" aria-label="Professional highlights">
+          <div class="profile-head"><strong>Professional snapshot</strong><span class="location">DFW, TX</span></div>
+          <dl class="facts">
+            <div><dt>3+ years</dt><dd>IT experience</dd></div><div><dt>3.8 GPA</dt><dd>Texas Tech University</dd></div>
+            <div><dt>CCNA</dt><dd>Cisco certified</dd></div><div><dt>CompTIA A+</dt><dd>IT support certified</dd></div>
+          </dl>
+          <p class="availability"><span class="dot" aria-hidden="true"></span>Open to full-time technology and consulting opportunities</p>
+        </aside>
       </div>
     </section>
-
-    <section class="marquee" aria-label="Areas of focus">
-      <div class="marquee-track">
-        <span>AI orchestration</span><i></i><span>Automation</span><i></i><span>Data analysis</span><i></i><span>System design</span><i></i><span>Creative problem solving</span><i></i><span>AI orchestration</span><i></i><span>Automation</span><i></i><span>Data analysis</span><i></i><span>System design</span><i></i><span>Creative problem solving</span><i></i>
-      </div>
-    </section>
-
-    <section id="about" class="section section-shell about-section">
-      <div class="section-kicker reveal"><span>01</span> About</div>
-      <div class="about-grid">
-        <div class="about-heading reveal">
-          <h2>Technical by foundation.<br><span>Creative by approach.</span></h2>
-        </div>
-        <div class="about-copy reveal" data-delay="1">
-          <p class="lead">I’m interested in the space where technology, creativity, and business problems meet.</p>
-          <p>My background in IT taught me to work from the real problem outward: listen carefully, isolate what matters, build a practical solution, and improve it through use. Today, I bring that same approach to AI systems, automation, data, and modern infrastructure.</p>
-          <p>I recently earned a BBA in Information Technology from Texas Tech University with a 3.8 GPA. I’m looking for early-career work where curiosity is useful, experimentation is encouraged, and ideas are expected to become tangible.</p>
-          <div class="about-tags" aria-label="Working style">
-            <span>Systems thinker</span><span>Hands-on builder</span><span>Clear communicator</span><span>Always learning</span>
-          </div>
+    <section id="about">
+      <div class="wrap about-grid">
+        <div><p class="kicker">01 / About</p><h2>Bridging technology<br>and business.</h2></div>
+        <div class="about-copy">
+          <p>I earned a BBA in Information Technology from Texas Tech University with a 3.8 GPA. During my three-year IT internship at IB-Supply, I supported employees, maintained systems, audited data and helped improve everyday technical processes.</p>
+          <p>I enjoy understanding how a business operates, identifying the underlying problem and finding a solution that people can actually use. Outside of work, I explore AI agents, automation, networking and data-driven systems through hands-on projects.</p>
+          <p>I'm particularly interested in technology consulting, implementation, business and process analysis, technical project work and infrastructure solutions.</p>
         </div>
       </div>
     </section>
-
-    <section id="work" class="section section-shell work-section">
-      <div class="section-heading reveal">
-        <div><div class="section-kicker"><span>02</span> Selected projects</div><h2>Systems with a purpose.</h2></div>
-        <p>Projects that connect experimentation with structure, safeguards, and real-world usability.</p>
-      </div>
-
-      <article class="paperclip-case reveal">
-        <div class="case-topline">
-          <div><span class="project-number">Featured project · 01</span><span class="project-status"><i></i> Independently built</span></div>
-          <span class="project-type">AI systems / orchestration</span>
-        </div>
-
-        <div class="case-intro">
-          <div class="case-title">
-            <div class="paperclip-symbol" aria-hidden="true"><span>P</span></div>
-            <div><h3>Paperclip Agent Control Plane</h3><p>A role-based agent operations system built and configured on dedicated hardware.</p></div>
-          </div>
-          <p class="case-summary">Paperclip coordinates a small fleet of specialized agents, routes work by role and provider availability, and keeps research operations observable, recoverable, and safe by default.</p>
-        </div>
-
-        <div class="architecture-panel">
-          <div class="panel-label"><span>System architecture</span><span class="live-label"><i></i> Conceptual view</span></div>
-          <div class="architecture" role="img" aria-label="Objectives flow into the Paperclip control plane, then to specialized agents, role-pinned models and tools, operational services, and tested output.">
-            <div class="arch-row arch-entry">
-              <div class="arch-node node-user"><span class="node-icon">◎</span><div><strong>Objectives</strong><small>Goal + constraints</small></div></div>
-            </div>
-            <div class="arch-connector"><span></span></div>
-            <div class="arch-row">
-              <div class="arch-node node-orchestrator"><span class="node-icon">✦</span><div><strong>Paperclip control plane</strong><small>Tasks · routes · recovery</small></div><b class="pulse-ring"></b></div>
-            </div>
-            <div class="arch-connector split"><span></span><span></span><span></span></div>
-            <div class="arch-row arch-agents">
-              <div class="arch-node mini"><span>01</span><div><strong>Phoenix</strong><small>Manager</small></div></div>
-              <div class="arch-node mini"><span>02</span><div><strong>Forge</strong><small>Engineering</small></div></div>
-              <div class="arch-node mini"><span>03</span><div><strong>Oracle</strong><small>Research</small></div></div>
-              <div class="arch-node mini"><span>04</span><div><strong>Droid + Icarus</strong><small>Workers</small></div></div>
-            </div>
-            <div class="arch-connector merge"><span></span></div>
-            <div class="arch-row arch-services">
-              <div class="arch-node wide"><span class="node-icon">◇</span><div><strong>Models · APIs · tools</strong><small>Role-pinned routes and controlled execution</small></div><div class="tiny-bars"><i></i><i></i><i></i></div></div>
-              <div class="arch-node wide"><span class="node-icon">▣</span><div><strong>Scheduler · Max HQ · recovery</strong><small>Operations, visibility, and resilience</small></div><div class="tiny-stack"><i></i><i></i><i></i></div></div>
-            </div>
-            <div class="arch-connector"><span></span></div>
-            <div class="arch-row">
-              <div class="arch-node node-output"><span class="node-icon">✓</span><div><strong>Tested output</strong><small>Logs · replay · safeguards</small></div></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="case-details">
-          <div class="case-story">
-            <span class="detail-label">Why I built it</span>
-            <h4>From isolated prompts to agent operations.</h4>
-            <p>I wanted an operating layer where agent roles, task routing, recovery behavior, tests, and dashboards were explicit. Paperclip became a hands-on environment for building dependable workflows instead of relying on an opaque chain of prompts.</p>
-          </div>
-          <div class="case-decisions">
-            <span class="detail-label">Design decisions</span>
+    <section id="experience">
+      <div class="wrap">
+        <div class="section-head"><div><p class="kicker">02 / Background</p><h2>Experience &amp; credentials</h2></div></div>
+        <div class="experience-grid">
+          <article class="card">
+            <p class="label">Professional experience</p>
+            <div class="role-head"><div><h3>IT Intern · IB-Supply</h3><p>Carrollton, Texas</p></div><p>May 2022 – July 2025</p></div>
+            <p>Served as a primary IT support contact for everyday technical issues and business system needs.</p>
             <ul>
-              <li><span>01</span><div><strong>Give every agent a job</strong><small>Management, engineering, research, and worker roles have clear ownership.</small></div></li>
-              <li><span>02</span><div><strong>Pin routes to intent</strong><small>Critical engineering work is directed to the right role and model route.</small></div></li>
-              <li><span>03</span><div><strong>Recover quietly</strong><small>Provider outages enter a waiting state with bounded retries and cooldowns.</small></div></li>
-              <li><span>04</span><div><strong>Require evidence</strong><small>Replay tests and default-off safety gates prevent weak experiments from being promoted.</small></div></li>
+              <li>Troubleshot hardware, software, operating systems, peripherals and network connectivity.</li>
+              <li>Imaged and deployed workstations, assisted with employee onboarding and offboarding, and supported account management.</li>
+              <li>Maintained technology assets, documentation and repeatable troubleshooting procedures.</li>
+              <li>Audited database records, corrected discrepancies and supported data quality.</li>
+              <li>Supported website content updates and NetSuite-related internal workflows.</li>
             </ul>
+          </article>
+          <div class="experience-side">
+            <article class="card"><p class="label">Education</p><div class="role-head"><div><h3>Texas Tech University</h3><p>BBA in Information Technology</p></div></div><p>Graduated with a 3.8 GPA, with a foundation in business systems, analytics, networking and technology management.</p></article>
+            <article class="card"><p class="label">Certifications</p><div class="cert-list">
+              <div class="cert"><span class="cert-badge" aria-hidden="true">CCNA</span><div><strong>Cisco CCNA</strong><small>Cisco Certified Network Associate</small></div></div>
+              <div class="cert"><span class="cert-badge" aria-hidden="true">A+</span><div><strong>CompTIA A+</strong><small>IT support, hardware and systems</small></div></div>
+            </div></article>
           </div>
         </div>
-
-        <div class="case-capabilities" aria-label="Paperclip capabilities">
-          <div><span class="cap-icon">↗</span><strong>Agent fleet</strong><small>Coordinate five agents with distinct operational roles.</small></div>
-          <div><span class="cap-icon">⌘</span><strong>Role-pinned routing</strong><small>Send work to the correct role and configured provider route.</small></div>
-          <div><span class="cap-icon">◫</span><strong>Provider recovery</strong><small>Pause safely, bound retries, and resume when services return.</small></div>
-          <div><span class="cap-icon">◉</span><strong>Max HQ dashboards</strong><small>Expose system activity and research quality for review.</small></div>
-          <div><span class="cap-icon">✓</span><strong>Replay testing</strong><small>Test decisions against frozen data before changing behavior.</small></div>
-          <div><span class="cap-icon">⌁</span><strong>Safety gates</strong><small>Keep live execution disabled until evidence is sufficient.</small></div>
-        </div>
-
-        <div class="case-footer">
-          <div class="tech-line"><span>Paperclip</span><span>AI agents</span><span>Multi-provider routing</span><span>Node.js</span><span>Python</span><span>Linux / WSL</span><span>Automation</span><span>Dashboards</span></div>
-          <p><span aria-hidden="true">🔒</span> Portfolio view intentionally omits credentials, private network details, and sensitive configuration.</p>
-        </div>
-      </article>
-
-      <div class="projects-grid">
-        <article class="project-card project-trading reveal">
-          <div class="project-art" aria-hidden="true">
-            <svg viewBox="0 0 560 320">
-              <defs><linearGradient id="tradeFill" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#71f6d1" stop-opacity=".3"/><stop offset="1" stop-color="#7ba8ff" stop-opacity="0"/></linearGradient></defs>
-              <g class="art-grid" stroke="#7f95a0" opacity=".14"><path d="M0 64H560M0 128H560M0 192H560M0 256H560M93 0V320M186 0V320M279 0V320M372 0V320M465 0V320"/></g>
-              <path d="M0 252C52 246 77 229 116 234C162 240 173 164 224 179C275 195 285 134 329 142C385 153 395 73 447 101C487 122 516 70 560 55V320H0Z" fill="url(#tradeFill)"/>
-              <path d="M0 252C52 246 77 229 116 234C162 240 173 164 224 179C275 195 285 134 329 142C385 153 395 73 447 101C487 122 516 70 560 55" fill="none" stroke="#71f6d1" stroke-width="3"/>
-              <g fill="#0a1117" stroke="#93a7b0"><rect x="47" y="42" width="110" height="52" rx="12"/><rect x="226" y="32" width="110" height="52" rx="12"/><rect x="404" y="182" width="110" height="52" rx="12"/></g>
-              <g fill="#dce7eb" font-size="12" font-family="Arial" letter-spacing="1"><text x="68" y="73">DATA INPUT</text><text x="248" y="63">VALIDATE</text><text x="430" y="213">LOG + REVIEW</text></g>
-              <g stroke="#7ba8ff" stroke-width="1.5" stroke-dasharray="4 5"><path d="M157 68H226"/><path d="M336 58C400 58 441 110 454 182"/></g>
-            </svg>
-          </div>
-          <div class="project-meta"><span>02</span><span>Real system / research</span></div>
-          <h3>Prediction Market Research Lab</h3>
-          <p>A paper-only research workflow inside Paperclip that tests decision logic with frozen-data replay, bounded challengers, risk gates, and evidence-based promotion.</p>
-          <div class="project-points"><span>Replay testing</span><span>Multiple data sources</span><span>Risk controls</span><span>Decision engines</span><span>Research agents</span><span>Dashboards</span></div>
-          <div class="project-insight"><strong>Safety principle</strong><span>Experiments stay isolated and live execution stays off when the evidence is insufficient.</span></div>
-        </article>
-
-        <article class="project-card project-sql reveal" data-delay="1">
-          <div class="project-art" aria-hidden="true">
-            <svg viewBox="0 0 560 320">
-              <defs><linearGradient id="sqlGlow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7ba8ff" stop-opacity=".22"/><stop offset="1" stop-color="#b978ff" stop-opacity=".05"/></linearGradient></defs>
-              <rect x="42" y="38" width="476" height="244" rx="20" fill="url(#sqlGlow)" stroke="#7ba8ff" stroke-opacity=".35"/>
-              <g fill="#0a131b" stroke="#8298a3" stroke-opacity=".48"><rect x="68" y="69" width="132" height="46" rx="9"/><rect x="68" y="137" width="132" height="46" rx="9"/><rect x="68" y="205" width="132" height="46" rx="9"/><rect x="350" y="86" width="142" height="54" rx="11"/><rect x="350" y="181" width="142" height="54" rx="11"/></g>
-              <g fill="#dce7eb" font-size="11" font-family="Arial" letter-spacing="1"><text x="88" y="97">INVENTORY</text><text x="88" y="165">ASSETS</text><text x="88" y="233">LOCATIONS</text><text x="374" y="118">EXCEPTIONS</text><text x="374" y="213">AUDIT VIEW</text></g>
-              <g fill="none" stroke="#71f6d1" stroke-width="2"><path d="M200 92H274V113H350"/><path d="M200 160H302V113H350"/><path d="M200 228H276V208H350"/><path d="M302 113V208H350"/></g>
-              <g fill="#71f6d1"><circle cx="274" cy="113" r="4"/><circle cx="302" cy="160" r="4"/><circle cx="276" cy="208" r="4"/></g>
-              <text x="280" y="55" text-anchor="middle" fill="#dce7eb" opacity=".9" font-size="11" font-family="Arial" letter-spacing="1.3">SQL DATA QUALITY PIPELINE</text>
-            </svg>
-          </div>
-          <div class="project-meta"><span>03</span><span>SQL / portfolio lab</span></div>
-          <h3>Inventory Data Quality Lab</h3>
-          <p>A self-directed SQL portfolio lab using a synthetic inventory dataset, inspired by the database auditing and discrepancy correction I performed at IB-Supply.</p>
-          <div class="project-points"><span>MySQL</span><span>Joins</span><span>CTEs</span><span>Duplicate detection</span><span>Referential integrity</span><span>Exception reporting</span></div>
-          <div class="project-insight"><strong>Lab scope</strong><span>Built to demonstrate how I would turn messy operational records into an auditable correction queue.</span></div>
-        </article>
-
-        <article class="project-card project-data reveal" data-delay="1">
-          <div class="project-art" aria-hidden="true">
-            <svg viewBox="0 0 560 320">
-              <g class="data-dots" fill="#7ba8ff"><circle cx="78" cy="239" r="6"/><circle cx="121" cy="216" r="6"/><circle cx="164" cy="228" r="6"/><circle cx="207" cy="176" r="6"/><circle cx="250" cy="188" r="6"/><circle cx="293" cy="140" r="6"/><circle cx="336" cy="153" r="6"/><circle cx="379" cy="108" r="6"/><circle cx="422" cy="116" r="6"/><circle cx="465" cy="66" r="6"/></g>
-              <path d="M62 254L481 46" stroke="#b978ff" stroke-width="2.5" opacity=".9"/>
-              <path d="M60 48V264H502" fill="none" stroke="#81959e" opacity=".35"/>
-              <g fill="#dce7eb" opacity=".9" font-size="11" font-family="Arial"><text x="66" y="40">REGRESSION VIEW</text><text x="420" y="285">DATA → INSIGHT</text></g>
-              <g transform="translate(348 185)"><rect width="146" height="55" rx="12" fill="#0b141b" stroke="#7ba8ff" stroke-opacity=".45"/><path d="M20 36l20-14 18 6 24-17 22 6" fill="none" stroke="#71f6d1" stroke-width="2"/><text x="110" y="34" fill="#dce7eb" font-size="12" font-family="Arial">r²</text></g>
-            </svg>
-          </div>
-          <div class="project-meta"><span>04</span><span>Python / portfolio lab</span></div>
-          <h3>Support Operations Analytics Lab</h3>
-          <p>A self-directed analytics lab using synthetic support-ticket data to clean records, explore recurring issue patterns, test relationships, and produce a concise operations view.</p>
-          <div class="project-points"><span>Python</span><span>pandas</span><span>Data cleaning</span><span>Regression</span><span>Excel</span><span>Visualization</span><span>Statistical analysis</span></div>
-          <div class="project-insight"><strong>Lab scope</strong><span>Designed to show a complete path from imperfect source data to a careful, decision-ready explanation.</span></div>
-        </article>
-
-        <article class="project-card project-api reveal">
-          <div class="project-art" aria-hidden="true">
-            <svg viewBox="0 0 560 320">
-              <defs><linearGradient id="apiLine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#71f6d1"/><stop offset="1" stop-color="#b978ff"/></linearGradient></defs>
-              <g fill="none" stroke="#7f95a0" opacity=".14"><path d="M0 64H560M0 128H560M0 192H560M0 256H560M93 0V320M186 0V320M279 0V320M372 0V320M465 0V320"/></g>
-              <g fill="#0a131b" stroke="#7ba8ff" stroke-opacity=".46"><rect x="42" y="116" width="118" height="72" rx="14"/><rect x="221" y="52" width="118" height="72" rx="14"/><rect x="221" y="197" width="118" height="72" rx="14"/><rect x="400" y="116" width="118" height="72" rx="14"/></g>
-              <g fill="#dce7eb" font-size="11" font-family="Arial" letter-spacing="1"><text x="73" y="157">API INPUT</text><text x="245" y="93">VALIDATE</text><text x="253" y="238">LOG ERRORS</text><text x="428" y="157">OUTPUT</text></g>
-              <g fill="none" stroke="url(#apiLine)" stroke-width="2.5"><path d="M160 152H191C208 152 221 139 221 122V106"/><path d="M160 152H191C208 152 221 165 221 182V215"/><path d="M339 88H369C387 88 400 102 400 120V152"/><path d="M339 233H369C387 233 400 219 400 201V152"/></g>
-              <g fill="#71f6d1"><circle cx="191" cy="152" r="5"/><circle cx="369" cy="152" r="5"/></g>
-              <text x="280" y="296" text-anchor="middle" fill="#dce7eb" opacity=".9" font-size="11" font-family="Arial" letter-spacing="1.3">FETCH → CHECK → TRANSFORM → REPORT</text>
-            </svg>
-          </div>
-          <div class="project-meta"><span>05</span><span>Automation / portfolio prototype</span></div>
-          <h3>API Intake & Alerting Prototype</h3>
-          <p>A self-directed prototype using simulated API responses to validate incoming JSON, isolate failures, log exceptions, and prepare clean records for reporting.</p>
-          <div class="project-points"><span>Python</span><span>REST APIs</span><span>JSON</span><span>Schema validation</span><span>Error handling</span><span>Logging</span><span>Scheduled jobs</span></div>
-          <div class="project-insight"><strong>Prototype scope</strong><span>Designed as small, replaceable stages so a failed source does not make the entire workflow opaque.</span></div>
-        </article>
-
-        <article class="project-card project-process reveal">
-          <div class="project-art process-art" aria-hidden="true">
-            <div class="flow-item active"><span>01</span><strong>Intake</strong></div><i></i><div class="flow-item"><span>02</span><strong>Isolate</strong></div><i></i><div class="flow-item"><span>03</span><strong>Resolve</strong></div><i></i><div class="flow-item"><span>04</span><strong>Document</strong></div>
-          </div>
-          <div class="project-meta"><span>06</span><span>Real work / process improvement</span></div>
-          <h3>Standardizing IT Troubleshooting</h3>
-          <p>At IB-Supply, I recognized that recurring support issues needed a more consistent response. I created a standardized troubleshooting checklist to guide diagnosis, capture what had already been tried, and reduce repeat problems.</p>
-          <div class="process-story">
-            <div><span>Pattern</span><p>Similar issues were being approached differently each time.</p></div>
-            <div><span>Intervention</span><p>A repeatable checklist made diagnosis clearer and more consistent.</p></div>
-            <div><span>Value</span><p>Better documentation supported faster follow-up and knowledge sharing.</p></div>
-          </div>
-        </article>
       </div>
     </section>
-
-    <section id="experience" class="section section-shell experience-section">
-      <div class="section-heading reveal">
-        <div><div class="section-kicker"><span>03</span> Experience</div><h2>Where I built the foundation.</h2></div>
-      </div>
-      <div class="timeline">
-        <article class="timeline-item reveal">
-          <div class="timeline-marker"><span></span></div>
-          <div class="timeline-when">3 years</div>
-          <div class="timeline-main"><div class="role-line"><h3>IT Intern</h3><span>IB-Supply</span></div><p>Served as the primary IT support contact across day-to-day hardware, software, operating system, peripheral, and connectivity issues.</p>
-            <ul><li>Imaged, configured, and deployed employee workstations.</li><li>Supported onboarding, offboarding, account processes, and password resets.</li><li>Maintained IT asset inventory and internal documentation.</li><li>Audited database records and corrected data discrepancies.</li><li>Updated website content and supported internal systems.</li></ul>
+    <section id="work">
+      <div class="wrap">
+        <div class="section-head"><div><p class="kicker">03 / Selected work</p><h2>Projects &amp; practical applications</h2></div><p>Hands-on experiments and work examples across intelligent systems, data, automation and business processes.</p></div>
+        <article class="card feature">
+          <div>
+            <p class="label">Featured · Personal systems project</p>
+            <h3>SWB | Multi-Agent AI System</h3>
+            <p>A personal research and automation environment configured on dedicated hardware, using agent orchestration to coordinate specialized AI roles, manage tasks and support controlled execution.</p>
+            <p>The system brings together role-based model routing, shared knowledge, operational monitoring, recovery workflows and testing. Its research workflows are paper-only; live trading remains disabled.</p>
+            <div class="tags"><span>AI agents</span><span>Paperclip / Hermes</span><span>Python</span><span>Linux / WSL</span><span>APIs</span><span>Obsidian</span><span>Monitoring</span></div>
+          </div>
+          <div class="architecture" aria-label="Conceptual four-agent architecture">
+            <span class="label">System overview</span>
+            <div class="node"><strong>Research objectives</strong><small>Goals and constraints</small></div>
+            <div class="connector"></div>
+            <div class="node manager"><strong>Phoenix</strong><small>Coordination &amp; delegation</small></div>
+            <div class="connector"></div>
+            <div class="workers">
+              <div class="node"><strong>Forge</strong><small>Engineering</small></div>
+              <div class="node"><strong>Oracle</strong><small>Research</small></div>
+              <div class="node"><strong>Icarus</strong><small>Diagnostics &amp; QA</small></div>
+            </div>
+            <div class="connector"></div>
+            <div class="node"><strong>Shared memory &amp; operational tools</strong><small>Documentation · monitoring · validation</small></div>
           </div>
         </article>
-        <article class="timeline-item reveal" data-delay="1">
-          <div class="timeline-marker"><span></span></div>
-          <div class="timeline-when">Recent graduate</div>
-          <div class="timeline-main"><div class="role-line"><h3>BBA, Information Technology</h3><span>Texas Tech University</span></div><p>Built a broad technical and business foundation across data, systems, programming, analysis, networking, and technology-enabled decision making.</p>
-            <div class="education-stat"><strong>3.8</strong><span>GPA</span></div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="toolkit" class="section section-shell toolkit-section">
-      <div class="section-heading reveal">
-        <div><div class="section-kicker"><span>04</span> Technical toolkit</div><h2>Built across the stack.</h2></div>
-        <p>A practical mix of technologies I’ve used to analyze, build, connect, and support systems.</p>
-      </div>
-      <div class="toolkit-grid">
-        <article class="tool-group reveal"><div class="tool-icon ai-icon">✦</div><h3>AI & Automation</h3><ul><li>AI / LLM systems</li><li>Agent orchestration</li><li>Prompt engineering</li><li>Model routing</li><li>Agent workflows</li><li>Automation</li></ul></article>
-        <article class="tool-group reveal" data-delay="1"><div class="tool-icon data-icon">⌁</div><h3>Data</h3><ul><li>Python</li><li>pandas</li><li>SQL / MySQL</li><li>Excel</li><li>Statistical analysis</li><li>Data visualization</li></ul></article>
-        <article class="tool-group reveal" data-delay="2"><div class="tool-icon dev-icon">&lt;/&gt;</div><h3>Development</h3><ul><li>APIs</li><li>Git</li><li>Web workflows</li><li>Data pipelines</li><li>Testing</li><li>Documentation</li></ul></article>
-        <article class="tool-group reveal"><div class="tool-icon infra-icon">▣</div><h3>Infrastructure</h3><ul><li>Linux / WSL</li><li>Docker</li><li>Networking</li><li>System configuration</li><li>Windows</li><li>Hardware support</li></ul></article>
-        <article class="tool-group reveal" data-delay="1"><div class="tool-icon biz-icon">◎</div><h3>Business / IT</h3><ul><li>Troubleshooting</li><li>Process improvement</li><li>Asset management</li><li>Account processes</li><li>Database auditing</li><li>User support</li></ul></article>
-      </div>
-    </section>
-
-    <section class="section thinking-section">
-      <div class="section-shell">
-        <div class="section-heading reveal">
-          <div><div class="section-kicker"><span>05</span> How I think</div><h2>Curiosity, made operational.</h2></div>
-          <p>I like ambiguity at the start—as long as the work becomes clearer with every step.</p>
+        <div class="project-grid">
+          <article class="card project-card"><p class="label">Research / simulation</p><h3>Prediction Market Research Lab</h3><p>A paper-only research workflow that evaluates decision logic through historical replay, risk controls and evidence-based testing before changes are promoted.</p><div class="tags"><span>Data analysis</span><span>Risk controls</span><span>Replay testing</span><span>Dashboards</span></div></article>
+          <article class="card project-card"><p class="label">SQL / synthetic-data lab</p><h3>Inventory Data Quality Lab</h3><p>A self-directed SQL lab inspired by my database auditing work at IB-Supply. It uses synthetic inventory records to identify duplicates, validate relationships and organize discrepancies for correction.</p><div class="tags"><span>SQL / MySQL</span><span>CTEs</span><span>Joins</span><span>Data quality</span></div></article>
+          <article class="card project-card"><p class="label">Analytics / synthetic-data lab</p><h3>Support Operations Analytics</h3><p>A portfolio lab exploring synthetic support-ticket data to clean records, identify recurring issues and present operational insights for decision-making.</p><div class="tags"><span>Python</span><span>pandas</span><span>Excel</span><span>Statistics</span><span>Visualization</span></div></article>
+          <article class="card project-card"><p class="label">Automation / prototype</p><h3>API Intake &amp; Alerting</h3><p>A simulated API workflow designed to validate incoming data, isolate failures, document exceptions and prepare structured records for reporting.</p><div class="tags"><span>REST APIs</span><span>JSON</span><span>Python</span><span>Logging</span></div></article>
+          <article class="card project-card"><p class="label">IB-Supply / real work</p><h3>Standardizing IT Troubleshooting</h3><p>Created a troubleshooting checklist to guide diagnosis, document previous attempts and make recurring support issues easier to handle consistently.</p><div class="tags"><span>Process improvement</span><span>Documentation</span><span>Root cause analysis</span></div></article>
         </div>
-        <ol class="thinking-flow reveal">
-          <li><span>01</span><div class="think-icon">?</div><strong>Understand</strong><small>Find the real problem</small></li>
-          <li><span>02</span><div class="think-icon">◇</div><strong>Explore</strong><small>Open the solution space</small></li>
-          <li><span>03</span><div class="think-icon">+</div><strong>Build</strong><small>Make the idea tangible</small></li>
-          <li><span>04</span><div class="think-icon">✓</div><strong>Test</strong><small>Challenge assumptions</small></li>
-          <li><span>05</span><div class="think-icon">↻</div><strong>Iterate</strong><small>Learn from use</small></li>
-          <li><span>06</span><div class="think-icon">↗</div><strong>Improve</strong><small>Leave it better</small></li>
-        </ol>
       </div>
     </section>
-
-    <section id="contact" class="section section-shell contact-section">
-      <div class="contact-card reveal">
-        <div class="contact-art" aria-hidden="true"><span></span><span></span><span></span><div>RR</div></div>
-        <div class="section-kicker"><span>06</span> Contact</div>
-        <h2>Let’s make something<br><span>useful and unexpected.</span></h2>
-        <p>I’m open to early-career opportunities where I can connect technical thinking, creative experimentation, and practical problem solving.</p>
-        <div class="contact-actions">
-          <a class="button button-primary" href="mailto:ryanrhodes0104@gmail.com">Email me <span aria-hidden="true">↗</span></a>
-          <a class="button button-ghost" href="https://www.linkedin.com/in/ryan-rhodes-221a3624b" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a class="button button-ghost phone-button" href="tel:+19725363240">Call (972) 536-3240</a>
-          <button class="button button-ghost copy-button" type="button" data-copy-email data-email="ryanrhodes0104@gmail.com">Copy email</button>
+    <section id="toolkit">
+      <div class="wrap">
+        <div class="section-head"><div><p class="kicker">04 / Toolkit</p><h2>Technical &amp; business skills</h2></div><p>A combination of hands-on technical skills and business-oriented problem solving.</p></div>
+        <div class="skill-grid">
+          <article class="card skill-card"><h3>IT &amp; Infrastructure</h3><p>Windows, macOS, Linux / WSL, workstation deployment, Active Directory fundamentals, hardware diagnostics and asset management.</p></article>
+          <article class="card skill-card"><h3>Networking</h3><p>TCP/IP, DNS, DHCP, subnetting, VLANs, routing, switching and VPN fundamentals.</p></article>
+          <article class="card skill-card"><h3>Data &amp; Analytics</h3><p>SQL, MySQL, MS SQL, Python, Excel, Tableau, Power BI, regression and statistical modeling.</p></article>
+          <article class="card skill-card"><h3>AI &amp; Automation</h3><p>LLMs, agent orchestration, prompt engineering, model routing, scripting, PyTorch and workflow automation.</p></article>
+          <article class="card skill-card"><h3>Development &amp; Tools</h3><p>REST APIs, Git / GitHub, Docker, VS Code, web development, testing and technical documentation.</p></article>
+          <article class="card skill-card"><h3>Business &amp; Operations</h3><p>Process analysis, project methodologies, troubleshooting, CRM experience, NetSuite, Microsoft 365 and Google Workspace.</p></article>
         </div>
-        <div class="contact-meta">
-          <a href="mailto:ryanrhodes0104@gmail.com">ryanrhodes0104@gmail.com</a>
-          <a class="phone-meta" href="tel:+19725363240">Phone · (972) 536-3240</a>
-          <span>Dallas, Texas</span>
-          <a href="https://www.linkedin.com/in/ryan-rhodes-221a3624b" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </section>
+    <section id="contact" class="contact">
+      <div class="wrap contact-layout">
+        <div><p class="kicker">05 / Contact</p><h2>Let's connect.</h2><p>I'm open to full-time opportunities in technology consulting, business analysis, implementation and IT across the Dallas–Fort Worth area.</p></div>
+        <div>
+          <div class="actions"><a class="button primary" href="mailto:ryanrhodes0104@gmail.com">Email me <span aria-hidden="true">↗</span></a><a class="button secondary" href="https://www.linkedin.com/in/ryan-rhodes-221a3624b" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a><a class="button secondary" href="tel:+19725363240">Call me</a></div>
+          <div class="contact-links"><a href="mailto:ryanrhodes0104@gmail.com">ryanrhodes0104@gmail.com</a><a href="tel:+19725363240">(972) 536-3240</a><span>Dallas–Fort Worth, Texas</span></div>
         </div>
       </div>
     </section>
   </main>
-
-  <footer class="site-footer section-shell">
-    <div><span class="brand-mark small" aria-hidden="true">RR</span><span>Ryan Rhodes · Creative Technologist</span></div>
-    <p>Designed and built as an original portfolio experience.</p>
-    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
-  </footer>
-
-  <div class="toast" role="status" aria-live="polite" data-toast>Email copied</div>
-  <script src="script.js" defer></script>
+  <footer><div class="wrap footer-inner"><span>Ryan Rhodes · Technology &amp; IT Portfolio</span><a href="#top">Back to top ↑</a></div></footer>
 </body>
 </html>
